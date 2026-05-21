@@ -1,0 +1,6 @@
+@RizzologyBackend_HostAddress = http://localhost:5051
+
+GET {{RizzologyBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
